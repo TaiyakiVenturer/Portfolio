@@ -1,8 +1,7 @@
 <template>
   <div>
     <UPageHero
-      title="👋 嗨，你好！我是 TaiyakiVenturer"
-      description="我是一位充滿熱情的開發者，專注於大型語言模型應用、文檔處理與 NLP 和系統程式設計，並積極學習全端網頁開發。喜歡探索新技術，並將理論轉化為實際可用的應用程式。"
+      title="蘇軒益 (Syuan-Yi, Su)"
       :links="[{
         label: 'GitHub',
         to: 'https://github.com/TaiyakiVenturer',
@@ -17,7 +16,14 @@
         color: 'neutral',
         variant: 'subtle'
       }]"
-    />
+    >
+      <template #description>
+        <div class="space-y-2">
+          <p class="font-bold text-lg">TaiyakiVenturer | Backend Developer</p>
+          <p>我是一位充滿熱情的開發者，專注於大型語言模型應用、文檔處理與 NLP 和系統程式設計，並積極學習全端網頁開發。喜歡探索新技術，並將理論轉化為實際可用的應用程式。</p>
+        </div>
+      </template>
+    </UPageHero>
 
     <UPageSection
       id="tech-stack"

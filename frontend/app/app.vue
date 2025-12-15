@@ -11,8 +11,8 @@ useHead({
   }
 })
 
-const title = 'TaiyakiVenturer | Backend Developer'
-const description = 'Portfolio of TaiyakiVenturer - Backend Developer & LLM Enthusiast.'
+const title = '蘇軒益 Syuan-Yi Su | Backend Developer & AI Engineer'
+const description = '蘇軒益 (TaiyakiVenturer) - 專注於大型語言模型應用、Python 後端開發、NLP 文檔處理與系統程式設計。熟悉 Flask、Vue.js、ChromaDB、RAG 技術。Portfolio of backend developer specializing in LLM applications, NLP, and full-stack development.'
 
 useSeoMeta({
   title,
@@ -27,6 +27,11 @@ useSeoMeta({
 
 <template>
   <UApp>
+    <!-- 背景網格特效 - 使用 ClientOnly 避免 SSR 時主題不一致 -->
+    <ClientOnly>
+      <BackgroundGrid />
+    </ClientOnly>
+    
     <UHeader>
       <template #left>
         <NuxtLink to="/" class="text-xl font-bold">
